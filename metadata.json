@@ -1,0 +1,6 @@
+{
+  "name": "Swara Spatial — Interactive Cinema Timeline",
+  "description": "An interactive scroll- and cursor-scrubbed cinematic experience exploring Hindustani classical ragas and spatial acoustic resonance using direct HTML5 video timeline control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
