@@ -49,13 +49,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             About
           </a>
           <a
-            href="#music"
-            onClick={(e) => handleNavClick(e, 'music')}
-            className="text-[#F5EEE4]/80 hover:text-[#E8BD79] transition-colors whitespace-nowrap"
-          >
-            Music
-          </a>
-          <a
             href="#contact"
             onClick={(e) => handleNavClick(e, 'contact')}
             className="text-[#F5EEE4]/80 hover:text-[#E8BD79] transition-colors whitespace-nowrap"

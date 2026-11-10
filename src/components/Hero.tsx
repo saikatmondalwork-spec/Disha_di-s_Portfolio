@@ -14,7 +14,7 @@ import { NavSectionId } from './Navbar';
 interface HeroProps {
   onNavigate: (sectionId: NavSectionId) => void;
   reducedMotion: boolean;
-  externalSeekTime: { time: number; timestamp: number } | null;
+  externalSeekTime?: { time: number; timestamp: number } | null;
 }
 
 export const Hero: React.FC<HeroProps> = ({
@@ -206,12 +206,12 @@ export const Hero: React.FC<HeroProps> = ({
 
           {/* Primary & Secondary Buttons (Pill-shaped with circular icon badges) */}
           <div className="flex flex-wrap items-center gap-4">
-            {/* Primary Button: Explore Music -> Scrolls to #music */}
+            {/* Primary Button: Meet Sanchari -> Scrolls to #about */}
             <a
-              href="#music"
+              href="#about"
               onClick={(e) => {
                 e.preventDefault();
-                onNavigate('music');
+                onNavigate('about');
               }}
               className="
                 group inline-flex items-center gap-3.5 pl-6 pr-2 py-2
@@ -223,7 +223,7 @@ export const Hero: React.FC<HeroProps> = ({
                 focus-visible:outline-2 focus-visible:outline-[#C6A36A]
               "
             >
-              <span>Explore Music</span>
+              <span>Meet Sanchari</span>
               <span
                 aria-hidden="true"
                 className="
@@ -237,12 +237,12 @@ export const Hero: React.FC<HeroProps> = ({
               </span>
             </a>
 
-            {/* Secondary Button: Meet Sanchari -> Scrolls to #about */}
+            {/* Secondary Button: Let's Connect -> Scrolls to #contact */}
             <a
-              href="#about"
+              href="#contact"
               onClick={(e) => {
                 e.preventDefault();
-                onNavigate('about');
+                onNavigate('contact');
               }}
               className="
                 group inline-flex items-center gap-3 pl-2 pr-5 py-2
@@ -264,7 +264,7 @@ export const Hero: React.FC<HeroProps> = ({
               >
                 <ArrowUpRight className="w-4 h-4" />
               </span>
-              <span>Meet Sanchari</span>
+              <span>Let&apos;s Connect</span>
             </a>
           </div>
         </div>

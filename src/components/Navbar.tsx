@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { ArrowRight, Menu, X } from 'lucide-react';
 import { ARTIST_INFO } from '../data/portfolioData';
 
-export type NavSectionId = 'home' | 'about' | 'music' | 'contact';
+export type NavSectionId = 'home' | 'about' | 'contact';
 
 interface NavbarProps {
   activeSection: NavSectionId;
@@ -12,7 +12,6 @@ interface NavbarProps {
 const NAV_ITEMS: { id: NavSectionId; label: string; href: string }[] = [
   { id: 'home', label: 'Home', href: '#home' },
   { id: 'about', label: 'About', href: '#about' },
-  { id: 'music', label: 'Music', href: '#music' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
@@ -91,8 +90,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
         {/* Zone 3: Elegant "Explore Music" CTA with Circular Arrow + Mobile Menu Toggle */}
         <div className="flex items-center gap-3 shrink-0">
           <a
-            href="#music"
-            onClick={(e) => handleLinkClick(e, 'music')}
+            href="#contact"
+            onClick={(e) => handleLinkClick(e, 'contact')}
             className="
               group inline-flex items-center gap-3 pl-5 pr-1.5 py-1.5
               bg-[#151110]/90 hover:bg-[#1E1816]
@@ -103,7 +102,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
               focus-visible:outline-2 focus-visible:outline-[#C6A36A]
             "
           >
-            <span>Explore Music</span>
+            <span>Connect</span>
             <span
               aria-hidden="true"
               className="

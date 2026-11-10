@@ -145,10 +145,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onNavigate }) => {
             {/* Action Row */}
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
-                href="#music"
+                href="#contact"
                 onClick={(e) => {
                   e.preventDefault();
-                  onNavigate('music');
+                  onNavigate('contact');
                 }}
                 className="
                   group inline-flex items-center gap-3 pl-6 pr-2 py-2
@@ -159,7 +159,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onNavigate }) => {
                   focus-visible:outline-2 focus-visible:outline-[#C6A36A]
                 "
               >
-                <span>Explore A World of Ragas</span>
+                <span>Get in Touch</span>
                 <span
                   aria-hidden="true"
                   className="
